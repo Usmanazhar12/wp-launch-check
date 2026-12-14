@@ -1,0 +1,38 @@
+{
+  "name": "wp-launch-check",
+  "version": "1.0.0",
+  "description": "Check a WordPress site before launch: noindex, robots.txt, sitemap, SSL, redirects, mixed content, broken links and leftover staging URLs.",
+  "type": "module",
+  "bin": {
+    "wp-launch-check": "bin/wp-launch-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "seo",
+    "launch",
+    "checklist",
+    "staging",
+    "cli"
+  ],
+  "author": "Usman Azhar (https://usmanazhar.dev/)",
+  "homepage": "https://github.com/Usmanazhar12/wp-launch-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Usmanazhar12/wp-launch-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Usmanazhar12/wp-launch-check/issues"
+  },
+  "license": "MIT"
+}
